@@ -3,7 +3,7 @@
 
 2. Extract the contents of that zip to the root directory of your webserver (NGINX, APACHE, etc).
 
-3. Edit the config file (scripts/config.js) and change the values for PeBLServicesURL and PeBLServicesWSURL to point to your PeBL Services Server.
+3. Edit the config file (scripts/config.js) and change the values for PeBLServicesURL and PeBLServicesWSURL to point to your PeBL Services Server. See [Deploying PeBL Services](https://github.com/peblproject/PeBL-Services/wiki/Deploying-PeBL-Services) for setting up a PeBL Services server.
 
 4. At this point your PeBL WebReader should be accessible at the URL you have configured within your webserver.
 
